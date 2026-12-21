@@ -1,0 +1,30 @@
+{
+ "naive": {
+  "PR_AUC": 0.9998264007366232,
+  "F1": 0.9969983178692218,
+  "precision": 0.9961397757506651,
+  "recall": 0.9978583411662522,
+  "FPR": 0.0009542965366376463,
+  "ROC_AUC": 0.9999578314528159,
+  "accuracy": 0.9988106789257016,
+  "false_negatives": 180.0,
+  "false_positives": 325.0,
+  "test_rows": 424612.0,
+  "train_time_s": 86.60961890220642
+ },
+ "clean": {
+  "PR_AUC": 0.9999397541236654,
+  "F1": 0.9970141554821494,
+  "precision": 0.9974594101067842,
+  "recall": 0.996569298193428,
+  "FPR": 0.0004580475009572,
+  "ROC_AUC": 0.9999882647369264,
+  "accuracy": 0.9990875303903914,
+  "false_negatives": 173.0,
+  "false_positives": 128.0,
+  "test_rows": 329874.0,
+  "train_time_s": 64.7
+ },
+ "test_rows_with_copy_in_train": 103655,
+ "test_rows_with_same_features_in_train": 103693
+}

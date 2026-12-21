@@ -1,0 +1,11 @@
+Finding,Count,Conclusion
+Exact duplicate rows,"331,200 (11.7 %)",A random split would put copies in train and test. Remove duplicates BEFORE splitting.
+Conflicting duplicates,"719 vectors / 7,144 rows","Same features, different labels: no model can be right on both. Drop them."
+NaN values,"1,358 (Flow Bytes/s)",Must be imputed; imputer fitted on train only.
+Infinity values,"4,376 (Flow Bytes/s, Flow Packets/s)","Division by zero duration. Convert to NaN, then impute (train only)."
+Negative values,"2,446,321 values in 13 columns",Init_Win_bytes_* = -1 means 'window not observed' (flag it); the few other negatives are tool errors (clip at 0).
+Constant columns,8,Carry no information. Removed by a variance filter fitted on train.
+Identical (duplicated) columns,7 redundant copies,"Pure redundancy, e.g. Fwd Header Length.1. Drop before deduplication."
+Broken label encoding,3 web-attack labels,Replace the broken character by '-'.
+Destination Port,12 attack labels use one port in >=99 % of flows,Shortcut feature tied to the testbed. Drop it.
+Benign-only day,Monday,Shows normal traffic without attacks; useful as a clean baseline.

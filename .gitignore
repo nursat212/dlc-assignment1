@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dataset (must not be uploaded)
+data/
+
+# Local tool folders and report build files
+anaconda_projects/
+.ipynb_checkpoints/
+src/__pycache__/
+report/*.zip
+report/*_preview.pdf

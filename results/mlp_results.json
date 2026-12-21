@@ -1,0 +1,46 @@
+{
+ "config": {
+  "hidden": [
+   128,
+   64
+  ],
+  "dropout": 0.2,
+  "lr": 0.001,
+  "weight_decay": 1e-05,
+  "batch_size": 4096,
+  "max_epochs": 40,
+  "patience": 5
+ },
+ "seeds": [
+  {
+   "seed": 42,
+   "best_epoch": 39,
+   "epochs_run": 40,
+   "best_val_PR_AUC": 0.9997531168724838,
+   "train_time_s": 294.7304165363312,
+   "pos_weight": 5.541642189025879
+  },
+  {
+   "seed": 43,
+   "best_epoch": 39,
+   "epochs_run": 40,
+   "best_val_PR_AUC": 0.999762004214883,
+   "train_time_s": 320.83771419525146,
+   "pos_weight": 5.541642189025879
+  },
+  {
+   "seed": 44,
+   "best_epoch": 36,
+   "epochs_run": 40,
+   "best_val_PR_AUC": 0.9997272483883797,
+   "train_time_s": 303.72122955322266,
+   "pos_weight": 5.541642189025879
+  }
+ ],
+ "cost": {
+  "parameters": 16641,
+  "total_train_time_s_3_seeds": 919.3,
+  "mean_train_time_s_per_seed": 306.4,
+  "inference_ms_per_10k_flows": 3.54
+ }
+}

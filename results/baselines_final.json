@@ -1,0 +1,20 @@
+{
+ "LogReg": {
+  "params": {
+   "C": 10.0,
+   "class_weight": "balanced"
+  },
+  "train_s": 51.0,
+  "val_PR_AUC_full_train": 0.97766
+ },
+ "HistGB": {
+  "params": {
+   "learning_rate": 0.05,
+   "max_leaf_nodes": 127,
+   "l2_regularization": 1.0,
+   "max_iter": 200
+  },
+  "train_s": 64.7,
+  "val_PR_AUC_full_train": 0.99995
+ }
+}
